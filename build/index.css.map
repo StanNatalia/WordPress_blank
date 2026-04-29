@@ -1,0 +1,1 @@
+{"version":3,"file":"index.css","mappings":";;;AAAA;EAEI;AAAJ,C","sources":["webpack://myblock/./src/editor.scss"],"sourcesContent":[".wp-block-stan-myblock {\r\n   \r\n    background: red;\r\n}"],"names":[],"sourceRoot":""}
